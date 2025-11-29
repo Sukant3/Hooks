@@ -1,16 +1,53 @@
-# React + Vite
+📘 React Hooks Practice Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React + Vite project demonstrating the usage of essential React Hooks with real examples:
 
-Currently, two official plugins are available:
+This mini project helps understand the purpose and usage of each hook through small practical features like counters, fetching users, portfolio calculator, currency converter, reducer actions, and more.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+__________________________________________________________________________________________________________________________________
 
-## React Compiler
+🚀 Features Implemented
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+useState
 
-## Expanding the ESLint configuration
+useEffect
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+useRef
+
+useReducer
+
+useMemo
+
+useCallback
+________________________________________________________________________________________________________________________________
+
+📌 Hooks Overview
+
+| Hook            | Description                   | Example Implemented           |
+| --------------- | ----------------------------- | ----------------------------- |
+| **useState**    | Manages local component state | Counter, Portfolio, Converter |
+| **useEffect**   | Side effects, API calls       | Fetching Users                |
+| **useRef**      | Access DOM or mutable values  | Input Focus                   |
+| **useReducer**  | Complex state logic           | Increment/Decrement Counter   |
+| **useMemo**     | Memoized values               | Total Portfolio Value         |
+| **useCallback** | Memoized functions            | Click Handler & Converter     |
+
+
+🧠 Concepts Learned
+
+Managing state in multiple ways
+
+Preventing re-renders efficiently
+
+Using reducers like Redux
+
+Handling user inputs
+
+DOM manipulation with refs
+
+Memoization techniques in React
+_______________________________________________________________________________________________________________________________
+
+📜 License
+
+This project is open-source and free to use.
